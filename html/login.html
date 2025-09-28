@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <script src="../jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <div class="logo">
+        <a href="home.html"><img src="../image/IMG-20250811-WA0001.jpg" alt="logo"></a>
+        <h1>مرحبا بكم في مستشفى الشرطة النموذجي</h1>
+        <a id="home-page" href="index.html">الصفحة الرئيسية</a>
+    </div>
+
+    <form action="" class="form">
+        <h1>تسجيل الدخول</h1>
+        <input type="text" name="Username" class="username-box" placeholder="Enter Username" required>
+        <input type="password" name="password" class="password-box" placeholder="Enter password" required>
+        <input type="email" name="email" class="email-box" placeholder="Enter Email" required>
+        <input type="submit" value="دخول" id="submit">
+    </form>
+    <script>
+        $(".form").on('submit', function (a) {
+            a.preventDefault();
+            alert('مرحبا لقد تم تسجيل الدخول بنجاح');
+            $(this).find('input[type="email"],input[type="password"]').val('');
+        })
+
+    </script>
+</body>
+
+</html>
